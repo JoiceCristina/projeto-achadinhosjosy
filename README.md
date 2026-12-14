@@ -15,7 +15,7 @@ Página Sobre.
 Página de Contatos.
 
 
-** Funcionalidades Administração**
+**Funcionalidades Administração**
 
 Cadastro de produtos.
 Edição de produtos.
