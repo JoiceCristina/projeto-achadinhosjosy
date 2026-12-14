@@ -44,3 +44,7 @@ favoritos: registra os produtos favoritados pelos usuários.
 Projeto desenvolvido por Joice Cristina e Josimeire Dantas.
 Instituição: Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP) – Campus Capivari.
 
+**Referências**
+https://youtube.com/playlist?list=PLml5c7At3q5jER1JOW-E9tjZB_rCxjxqz&si=NW-NbCJzvxNgZ7td
+
+https://youtu.be/WVOS5E817Js?is=-Va8bGEZgwZXTNon
